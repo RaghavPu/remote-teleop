@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+.venv/
+venv/
+env/
+
+# Model checkpoints and weights
+checkpoints/
+*.pt
+*.ckpt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# Dataset and body models
+dataset/
+
+# Recordings (large frame dumps and videos)
+recordings/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+**/__MACOSX/
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

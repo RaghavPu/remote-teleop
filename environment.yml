@@ -1,0 +1,22 @@
+name: teleop
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu128
+    - torch==2.8.0+cu128
+    - torchvision==0.22.0+cu128
+    - numpy
+    - opencv-python
+    - loguru
+    - ultralytics==8.4.14
+    - timm==0.4.9
+    - einops
+    - progress
+    - scipy
+    - scikit-image
+    - yacs
+    - cyclonedds==0.10.2
